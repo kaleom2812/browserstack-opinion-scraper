@@ -1,0 +1,31 @@
+userName: omkale_1FpIy5
+accessKey: yxKgHuztv96pYoRQsozE
+
+framework: python
+
+platforms:
+  - os: Windows
+    osVersion: 11
+    browserName: Chrome
+    browserVersion: latest
+
+  - os: Windows
+    osVersion: 11
+    browserName: Edge
+    browserVersion: latest
+
+  - os: Windows
+    osVersion: 10
+    browserName: Firefox
+    browserVersion: latest
+
+  - deviceName: iPhone 14
+    osVersion: 16
+    browserName: safari
+
+  - deviceName: Samsung Galaxy S22
+    osVersion: 12.0
+    browserName: chrome
+
+buildName: Opinion Build
+projectName: Opinion Scraper Assignment
